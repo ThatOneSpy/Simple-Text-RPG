@@ -1,0 +1,12 @@
+C:\Users\Jerry Huang\Documents\GitHub\App-Testing\C#\Simple RPG\Engine\obj\Debug\net8.0\Engine.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jerry Huang\Documents\GitHub\App-Testing\C#\Simple RPG\Engine\obj\Debug\net8.0\Engine.AssemblyInfoInputs.cache
+C:\Users\Jerry Huang\Documents\GitHub\App-Testing\C#\Simple RPG\Engine\obj\Debug\net8.0\Engine.AssemblyInfo.cs
+C:\Users\Jerry Huang\Documents\GitHub\App-Testing\C#\Simple RPG\Engine\obj\Debug\net8.0\Engine.csproj.CoreCompileInputs.cache
+C:\Users\Jerry Huang\Documents\GitHub\App-Testing\C#\Simple RPG\Engine\obj\Debug\net8.0\Engine.sourcelink.json
+C:\Users\Jerry Huang\Documents\GitHub\App-Testing\C#\Simple RPG\Engine\bin\Debug\net8.0\Engine.deps.json
+C:\Users\Jerry Huang\Documents\GitHub\App-Testing\C#\Simple RPG\Engine\bin\Debug\net8.0\Engine.dll
+C:\Users\Jerry Huang\Documents\GitHub\App-Testing\C#\Simple RPG\Engine\bin\Debug\net8.0\Engine.pdb
+C:\Users\Jerry Huang\Documents\GitHub\App-Testing\C#\Simple RPG\Engine\obj\Debug\net8.0\Engine.dll
+C:\Users\Jerry Huang\Documents\GitHub\App-Testing\C#\Simple RPG\Engine\obj\Debug\net8.0\refint\Engine.dll
+C:\Users\Jerry Huang\Documents\GitHub\App-Testing\C#\Simple RPG\Engine\obj\Debug\net8.0\Engine.pdb
+C:\Users\Jerry Huang\Documents\GitHub\App-Testing\C#\Simple RPG\Engine\obj\Debug\net8.0\ref\Engine.dll

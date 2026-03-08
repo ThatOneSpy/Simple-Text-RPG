@@ -1,0 +1,131 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\Jerry Huang\\Documents\\GitHub\\App-Testing\\C#\\Simple RPG\\SuperAdventure\\SuperAdventure.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\Jerry Huang\\Documents\\GitHub\\App-Testing\\C#\\Simple RPG\\Engine\\Engine.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Jerry Huang\\Documents\\GitHub\\App-Testing\\C#\\Simple RPG\\Engine\\Engine.csproj",
+        "projectName": "Engine",
+        "projectPath": "C:\\Users\\Jerry Huang\\Documents\\GitHub\\App-Testing\\C#\\Simple RPG\\Engine\\Engine.csproj",
+        "packagesPath": "C:\\Users\\Jerry Huang\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Jerry Huang\\Documents\\GitHub\\App-Testing\\C#\\Simple RPG\\Engine\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Jerry Huang\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.418/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Jerry Huang\\Documents\\GitHub\\App-Testing\\C#\\Simple RPG\\SuperAdventure\\SuperAdventure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Jerry Huang\\Documents\\GitHub\\App-Testing\\C#\\Simple RPG\\SuperAdventure\\SuperAdventure.csproj",
+        "projectName": "SuperAdventure",
+        "projectPath": "C:\\Users\\Jerry Huang\\Documents\\GitHub\\App-Testing\\C#\\Simple RPG\\SuperAdventure\\SuperAdventure.csproj",
+        "packagesPath": "C:\\Users\\Jerry Huang\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Jerry Huang\\Documents\\GitHub\\App-Testing\\C#\\Simple RPG\\SuperAdventure\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Jerry Huang\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows7.0": {
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {
+              "C:\\Users\\Jerry Huang\\Documents\\GitHub\\App-Testing\\C#\\Simple RPG\\Engine\\Engine.csproj": {
+                "projectPath": "C:\\Users\\Jerry Huang\\Documents\\GitHub\\App-Testing\\C#\\Simple RPG\\Engine\\Engine.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.WindowsDesktop.App.WindowsForms": {
+              "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.418/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
